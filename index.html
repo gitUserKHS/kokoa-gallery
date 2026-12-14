@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ko">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kokoa ♡ 코아의 3D 갤러리</title>
+<meta name="description" content="코아를 360°로 돌려보고, 섬세한 의상과 손끝까지 만나 보세요. Blender 모델 다운로드.">
+<meta property="og:image" content="https://gituserkhs.github.io/kokoa-gallery/Portrait.png">
+<style>
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 72% 40%,#f8dce1,transparent 51%),#fffaf6;color:#492f30;font:15px Arial,'Malgun Gothic',sans-serif;min-height:100svh}header,main,footer{width:min(88%,1170px);margin:auto}header,footer,.row,.ctrl{display:flex;align-items:center;justify-content:space-between}header{height:83px;border-bottom:1px solid #693b391e}a{color:inherit;text-decoration:none}header b{font:italic bold 27px Georgia,serif;letter-spacing:-1px}b i,sup,.star{color:#ce647a}header a{font-size:13px}main{display:grid;grid-template-columns:46% 54%;align-items:center;min-height:calc(100svh - 142px);padding:20px 0}article{padding-left:6%}small,footer{font:bold 11px Arial;letter-spacing:2.4px;color:#965567}h1{font:italic clamp(90px,10.4vw,160px)/1 Georgia,serif;letter-spacing:-.08em;margin:15px 0 22px -5px}sup{font:normal .26em Georgia;vertical-align:top;display:inline-block;transform:rotate(14deg);margin:10px 0 0 10px}h2{font-size:21px;letter-spacing:-.8px;margin:0}p{line-height:1.9;color:#785c5a;word-break:keep-all;margin:13px 0 27px}.download{background:#59393e;color:white;border-radius:50px;padding:17px 24px;display:inline-flex;gap:20px;align-items:center;font-size:14px;box-shadow:0 8px 20px #68333a16}.download span{opacity:.8;font-size:12px}.download:hover{background:#9d5064}.row{margin-top:46px;gap:13px;justify-content:flex-start}.row a{width:28%;max-width:117px;text-align:center;font-size:12px;color:#785c5a}.row img{width:100%;aspect-ratio:1;object-fit:cover;display:block;border:4px solid white;border-radius:16px;box-shadow:0 4px 16px #54232b14;margin-bottom:10px;transition:.25s}.row a:hover img{transform:translateY(-5px)}.row a:first-child img{object-position:top}.row a:nth-child(2) img{object-position:left}.row a:last-child img{object-position:75%}section{text-align:center;position:relative;isolation:isolate}#spin{display:block;margin:auto;height:clamp(535px,73svh,1000px);max-width:100%;object-fit:contain;touch-action:pan-y;cursor:grab;user-select:none}#spin:active{cursor:grabbing}section:before{content:'';position:absolute;inset:5% 14% 15%;border-radius:50%;background:linear-gradient(#ffffffac,#ffffff25);outline:1px solid #fff;outline-offset:10px;z-index:-2}section:after{content:'';position:absolute;bottom:calc(70px + 3%);left:25%;width:50%;height:4%;background:radial-gradient(ellipse,#9242523b,transparent 67%);z-index:-1}.star{position:absolute;font-size:38px;left:16%;top:16%;pointer-events:none}.star+ .star{left:81%;top:58%;font-size:26px}.ctrl{width:245px;margin:0 auto 9px;font-size:13px;font-weight:bold}button{border:1px solid #e7c9cd;background:#fffc;color:inherit;cursor:pointer;border-radius:50%;width:42px;height:42px;font-size:20px}button:hover{background:#f7d3d9}section label{font-size:12px;color:#815c63}footer{border-top:1px solid #693b391e;height:59px;font-size:10px;letter-spacing:1.5px}dialog{padding:0;border:0;border-radius:18px;max-width:95vw;background:#f3f4fa}dialog::backdrop{background:#312124bf}dialog img{display:block;max-width:95vw;max-height:86svh}dialog button{position:absolute;right:10px;top:10px}
+@media(max-width:760px){header{height:60px}main{display:flex;flex-direction:column;padding:16px 0 32px}article{display:contents}section{order:1;width:100%}#spin{height:54svh;min-height:330px}small{font-size:9px}h1{font-size:65px;margin:5px 0}h2,p,.download,.row{order:2;text-align:center}h2{margin-top:29px;font-size:18px}p{font-size:14px}.row{width:100%;justify-content:center;margin-top:28px}footer{font-size:9px}}
+</style>
+<header><b><i>♡</i> Kokoa</b><a href="https://github.com/gitUserKHS/kokoa-gallery">GitHub ↗</a></header>
+<main><article>
+<small>CHARACTER GALLERY　 /　 03</small>
+<h1>Kokoa<sup>♥</sup></h1>
+<h2>안녕, 나는 코아야.</h2>
+<p>궁금한 게 생기면 언제든 내게 물어봐.<br>어려운 이야기도 우리 함께라면 괜찮아.</p>
+<a class="download" href="Kokoa_v3.blend" download>↓　Blender 모델 받기 <span>6.4 MB</span></a>
+<div class="row">
+<a href="Portrait.png"><img src="Portrait.png" alt="코아의 얼굴과 하트 핀">얼굴</a>
+<a href="Hands_Ankles.png"><img src="Hands_Ankles.png" alt="손가락과 샌들">손과 발</a>
+<a href="Preview.png"><img src="Preview.png" alt="코아 전신 네 방향">4면도</a>
+</div></article>
+<section><span class="star">✦</span><span class="star">✦</span>
+<img id="spin" tabindex="0" draggable="false" src="0.webp" alt="코아 360도 회전 모델" aria-describedby="hint">
+<div class="ctrl"><button aria-label="이전 각도">←</button><button aria-label="자동 회전" id="play">▷</button><output>000°</output><button aria-label="다음 각도">→</button></div>
+<label id="hint">좌우로 드래그하거나 방향키로 돌려봐</label></section></main>
+<footer><span>KOKOA　 /　 V.03</span><a href="Topology.png">TOPOLOGY ↗</a></footer>
+<dialog><button aria-label="닫기">×</button><img alt=""></dialog>
+<script>
+const img=document.querySelector('#spin'),buttons=document.querySelectorAll('.ctrl button'),box=document.querySelector('dialog')
+let n=0,timer,x,base
+const frames=Array.from({length:36},(_,i)=>{let p=new Image();p.src=i+'.webp';return p})
+function show(i){n=(i%36+36)%36;img.src=frames[n].src;document.querySelector('output').textContent=String(n*10).padStart(3,'0')+'°'}
+function stop(){clearInterval(timer);timer=null;buttons[1].textContent='▷';buttons[1].ariaLabel='자동 회전'}
+buttons[0].onclick=()=>{stop();show(n-1)}
+buttons[2].onclick=()=>{stop();show(n+1)}
+buttons[1].onclick=()=>{if(timer)return stop();buttons[1].textContent='Ⅱ';buttons[1].ariaLabel='일시 정지';timer=setInterval(()=>show(n+1),135)}
+img.onpointerdown=e=>{stop();x=e.clientX;base=n;img.setPointerCapture(e.pointerId)}
+img.onpointermove=e=>{if(img.hasPointerCapture(e.pointerId))show(base-Math.round((e.clientX-x)/10))}
+document.onkeydown=e=>{if(!box.open && ['ArrowLeft','ArrowRight'].includes(e.key))buttons[e.key==='ArrowLeft'?0:2].click()}
+document.querySelectorAll('.row a').forEach(a=>a.onclick=e=>{e.preventDefault();stop();box.querySelector('img').src=a.href;box.querySelector('img').alt=a.textContent;box.showModal()})
+box.onclick=()=>box.close()
+</script></html>
